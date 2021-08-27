@@ -4,6 +4,8 @@
 **Web-Storm**
 1. Go to Jet Brains and register as a student to get your license activated.
 2. Then install the Web Storm IDE from the given link.
+3. Write the basic code of HTML and save it.
+
 
 **Github Desktop**
 1. Downloaded and Installed Github Desktop.
