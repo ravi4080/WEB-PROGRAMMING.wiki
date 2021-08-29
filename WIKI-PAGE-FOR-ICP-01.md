@@ -45,9 +45,9 @@
 
 **VI. Forking the repository which adds to my GitHub account. **
 
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(378).png)
-
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(377).png)
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(378).png)
 
 
 
