@@ -13,5 +13,9 @@
 3. Created a repository with a relevant name and edit the readme file with the initial information.
 4. Created a folder for Web ICP's and add two folders ( Documentation and Source).
 5. Uploaded screenshots to the Documentation folder. 
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(367).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(366).png)
+
+### Created a branch in the repository and made a pull request
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(368).png)
 
