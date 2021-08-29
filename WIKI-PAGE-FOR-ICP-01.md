@@ -37,4 +37,17 @@
 
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(373).png)
 
+**VI. Synced both local repositories with the source and documentation folders with the remote repository. **
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(379).png)
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(375).png)
+
+**VI. Forking the repository which adds to my GitHub account. **
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(378).png)
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-01/DOCUMENTATION/Screenshot%20(377).png)
+
+
 
