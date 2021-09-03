@@ -1,0 +1,31 @@
+## WELCOME TO ICP - 02
+###  ICP-02 Consists of 3 tasks and every task is mentioned with screenshots.
+
+# Task-01
+Task-01 consists of the following tags
+1. Paragraphs
+2. Headings
+3. Unordered List
+4. Ordered List
+5. Two div and span elements
+6. Four or more block and inline elements
+7. Images with redirect links
+8. Video with controls
+
+Here, I have learnt something new about inserting a video player and the code part is interesting as we have to use <embed> tag and we should make changes in the link we want to insert.
+
+`       
+<
+embed
+                
+                src="https://www.youtube.com/embed/vIBnp5BYaw8?autohide=1&autoplay=1"
+                wmode="transparent"
+                type="video/mp4"
+                width="1000" height="500"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen
+                title="UMKC-ONLINE"
+         >
+        
+   `
+
