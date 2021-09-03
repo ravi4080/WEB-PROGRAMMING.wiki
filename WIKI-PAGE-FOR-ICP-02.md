@@ -38,7 +38,7 @@ embed
 ![Task-01 Code](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-1Code.png)
 
 # Task-02
-Task-02 insert a part of code that outputs the recent tabs under the search bar of google. I have used the code part given in the assignment and used a section tag to make recent tabs structure under the google search bar.
+Task-02 is to insert a part of code that outputs the recent tabs under the search bar of google. I have used the code part given in the assignment and used a section tag to make recent tabs structure under the google search bar.
 I have also added a notification and profile pic section to the top right corner of google page.
 
 ### Code Snippet for section tag
@@ -58,6 +58,44 @@ I have also added a notification and profile pic section to the top right corner
         </div>
         </a>
     </li>` 
+### Web Output
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-2OP.png)
+### Html Code
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-2Code.png)
+### CSS Code
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-2CSS.png)
+
+
+# Task-03
+Task-03 is to make a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements. I have used css to align the grid and set each color grid size to 70 x 70
+
+
+### Code Snippet for color grid
+`<div class="cube-grid" >
+        <span style="background: blue"></span>
+        <span style="background: orange"></span>
+        <span style="background: black"></span>
+        <span style="background: red"></span>
+        <span style="background: white"></span>
+        <span style="background: silver "></span>
+        <span style="background: pink"></span>
+        <span style="background: maroon"></span>
+        <span style="background: yellow "></span>
+    </div>`
+
+### Web Output
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-3OP.png)
+
+### Html Code
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-3Code.png)
+
+### CSS Code
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-3CSS.png)
+
+
+
+
+
 
 
 
