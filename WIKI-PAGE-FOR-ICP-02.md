@@ -14,6 +14,7 @@ Task-01 consists of the following tags
 
 Here, I have learnt something new about inserting a video player and the code part is interesting as we have to use <embed> tag and we should make changes in the link we want to insert.
 
+### Code Snippet
 `       
 <
 embed
@@ -28,14 +29,36 @@ embed
          >
         
    `
-### Task-01 Web Output
+### Web Output
 <br>
 
 ![Task-01 OP](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-1OP.png)
 <br>
+### Html Code
 ![Task-01 Code](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-1Code.png)
 
 # Task-02
-Task-02 insert a part of code that outputs the recent tabs under the search bar of google. I have used the code part given in the assignment and added a section tag to make recent tabs structure under the search bar. 
+Task-02 insert a part of code that outputs the recent tabs under the search bar of google. I have used the code part given in the assignment and used a section tag to make recent tabs structure under the google search bar.
+I have also added a notification and profile pic section to the top right corner of google page.
+
+### Code Snippet for section tag
+`<section class="recents">
+        
+        <a class="recent" href="https://www.hackerrank.com/" target="_blank">
+            <img src="https://cdn.worldvectorlogo.com/logos/hackerrank.svg"> HackerRank
+        </a>`
+### Code Snippet for notification and profile picture
+`<li><a class="user" href="#">
+        <div><img src="n.jpeg" height="28px"> 
+        </div>
+        </a> 
+    </li>
+    <li><a class="user" href="#">
+        <div ><img src="pic.jpg" style="height:28px" alt="Avatar">
+        </div>
+        </a>
+    </li>` 
+
+
 
 
