@@ -28,4 +28,14 @@ embed
          >
         
    `
+### Task-01 Web Output
+<br>
+
+![Task-01 OP](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-1OP.png)
+<br>
+![Task-01 Code](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-02/DOCUMENTATION/Task-1Code.png)
+
+# Task-02
+Task-02 insert a part of code that outputs the recent tabs under the search bar of google. I have used the code part given in the assignment and added a section tag to make recent tabs structure under the search bar. 
+
 
