@@ -21,9 +21,9 @@ I have created a simple UI with html and CSS involving written stylesheets avail
  
 
 Using javascript, I have implemented the functionality of the game. There are 3 main function in the javascript. 
-computerChoice() : By using Math.random() function, computer’s choice can be determined and acts accordingly.
-Game() : This function takes the input from computer and player. These inputs are used to update the score and display the scores to player using Html DOM elements.
-reset() : This function resets the game and brings the scores of both player and computer to 0.
+* computerChoice() : By using Math.random() function, computer’s choice can be determined and acts accordingly.<br>
+* Game() : This function takes the input from computer and player. These inputs are used to update the score and display the scores to player using Html DOM elements.<br>
+* reset() : This function resets the game and brings the scores of both player and computer to 0.<br>
 
 ## JS Code Snippet 
  ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(395).png)
