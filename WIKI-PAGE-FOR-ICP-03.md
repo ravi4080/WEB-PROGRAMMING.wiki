@@ -1,6 +1,7 @@
 # In Class Programming (ICP) – 03
 # Bootstrap, JavaScript
-
+[Video URL](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fc82f900-58bf-40be-a2c4-ada200853a95) <br>
+[Source Code URL](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080.git)
 ## Task-01:
 Task-01 is to create a simple game called Rock, Papers, Scissors (RPS). 
 ## Introduction:
