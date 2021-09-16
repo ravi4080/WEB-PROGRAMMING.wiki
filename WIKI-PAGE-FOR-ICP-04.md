@@ -5,7 +5,8 @@
 ## Task-01:
 Task-01 is to modify the given source code in order to change the image and text with respect to mouse hover on the given images.
  
-I have used jQuery to fill the given functions. With the id "image" of the div, I have 
+I have used jQuery to fill the given functions. With the id "image" of the div, I have accessed the 'src' and 'alt' attributes of the Html.
+
 ## Html Code Snippet
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(393).png)
  
