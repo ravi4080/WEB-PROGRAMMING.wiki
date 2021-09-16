@@ -5,9 +5,9 @@
 ## Task-01:
 Task-01 is to modify the given source code in order to change the image and text with respect to mouse hover on the given images.
  
-I have used jQuery to fill the given functions. With the id "image" of the div, I have accessed the 'src' and 'alt' attributes of the Html.
-Then, I have used simple jQuery to involve css() method for background images and the text() method for text when the mouse hovers. 
-Following is the output and code snippets of modifications in js file : 
+* I have used jQuery to fill the given functions. With the id "image" of the div, I have accessed the 'src' and 'alt' attributes of the Html.
+* Then, I have used simple jQuery to involve css() method for background images and the text() method for text when the mouse hovers. 
+* Following is the output and code snippets of modifications in js file : 
 
 
 ## Html Code Snippet
@@ -17,7 +17,7 @@ Following is the output and code snippets of modifications in js file :
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(394).png)
  
 
-Using javascript, I have implemented the functionality of the game. There are 3 main function in the javascript. 
+Using javascript, I have implemented the functionality of the game. There are 3 main functions in the javascript. 
 * computerChoice() : By using Math.random() function, computer’s choice can be determined and acts accordingly.<br>
 * Game() : This function takes the input from computer and player. These inputs are used to update the score and display the scores to player using Html DOM elements.<br>
 * reset() : This function resets the game and brings the scores of both player and computer to 0.<br>
