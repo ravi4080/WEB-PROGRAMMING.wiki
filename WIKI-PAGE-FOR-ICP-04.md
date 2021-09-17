@@ -10,24 +10,16 @@ Task-01 is to modify the given source code in order to change the image and text
 * Following is the output and code snippets of modifications in js file : 
 
 
-## Html Code Snippet
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(393).png)
- 
-## Css Code Snippet
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(394).png)
- 
-
-Using javascript, I have implemented the functionality of the game. There are 3 main functions in the javascript. 
-* computerChoice() : By using Math.random() function, computer’s choice can be determined and acts accordingly.<br>
-* Game() : This function takes the input from computer and player. These inputs are used to update the score and display the scores to player using Html DOM elements.<br>
-* reset() : This function resets the game and brings the scores of both player and computer to 0.<br>
-
-## JS Code Snippet 
- ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(395).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(396).png)
+## Output
+![Output1](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(404).png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(406).png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(407).png)
 
  
+## JavaScript Code Snippet
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(408).png)
 
+ 
 
 ## Task-02:
 Task-02 is to edit the given source code and output a responsive web page using bootstrap files. This responsive web designed pages are very useful where they can fit into any screen like mobile, tablet, desktop screen etc.,
