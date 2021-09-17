@@ -22,21 +22,14 @@ Task-01 is to modify the given source code in order to change the image and text
  
 
 ## Task-02:
-Task-02 is to edit the given source code and output a responsive web page using bootstrap files. This responsive web designed pages are very useful where they can fit into any screen like mobile, tablet, desktop screen etc.,
-This will be possible by importing bootstrap files provided by official bootstrap CDN. Bootstrap helps to make a web page responsive and so we use bootstrap here.
+Task-02 is to edit the given source code and output a GitHub profile finder. In order to make this task happen, I have finished the 3 functions in the javascript file using javascript, jQuery, AJAX and API call with XMLHttpRequest() method.
 Following is the output after making the necessary changes to the given code:
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(397).png)
- 
-_Image showing the web page when browser is in full screen mode_
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(397).png)
- 
-_Image showing the web page when browser is minimized (Responsive Web Design)_
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(398).png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(409).png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(410).png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(411).png)
 
+## JavaScript Code Snippets
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(412).png)
 
-## Html Code Snippets
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(399).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP3-ravi4080/blob/main/Documentation/Screenshot%20(400).png)
- 
 
  
