@@ -30,14 +30,14 @@ Task-01 is to create a ToDo list where it saves the tasks given with the due dat
  
 
 ## Task-02:
-Task-02 is to edit the given source code and output a GitHub profile finder. In order to make this task happen, I have finished the 3 functions in the javascript file using javascript, jQuery, AJAX and API call with XMLHttpRequest() method.
-Following is the output after making the necessary changes to the given code:
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(409).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(410).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(411).png)
+Task - 02 is to build a stopwatch. Here, I have clubbed both task-01 and task-02 to have use of the ToDo List. This made a countdown for the ToDo List. attached 
+## Output
+![]()
+![]()
+![]()
 
 ## JavaScript Code Snippets
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(412).png)
+![]()
 
 
  
