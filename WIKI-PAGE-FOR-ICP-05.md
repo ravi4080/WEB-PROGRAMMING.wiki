@@ -2,7 +2,6 @@
 # Angular
 [Video URL](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=14e22488-ecd7-4f94-97dd-adb000766e92) <br>
 [Source Code URL](https://github.com/ravi4080/WEB-PROGRAMMING/tree/main/WEB-2021/WEB-ICP-05)<br>
-[Public Repo URL ](https://github.com/ravi4080/WEB-PROGRAMMING/tree/main/WEB-2021/WEB-ICP-05)<br>
 [WIKI URL](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-05)
 
 
