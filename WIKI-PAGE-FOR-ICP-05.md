@@ -32,9 +32,12 @@ This error message will be raised when the user skips to fill the task name.
 
 
 ## Output
-![Output1](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(414).png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(419).png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(420).png)
+![Output1](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(414).png)<br><br><br>
+**This screenshot shows that user can add any number of tasks.**
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(419).png)<br><br><br>
+**This screenshot shows that the timer is enabled for ICP-05 task.**<br>
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(420).png)<br><br><br>
+**This screenshot shows that the timer is enabled for ICP-06 task.**
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(421).png)
 
  
