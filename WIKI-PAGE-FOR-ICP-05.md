@@ -6,7 +6,10 @@
 
 # Angular - Modules, Components
 Before going into the tasks, I would like to recall the basic concepts of Angular.
-
+* The basic building blocks of the Angular framework are Angular components that are organized into NgModules.
+* NgModules collect related code into functional sets. 
+* An Angular application is defined by a set of NgModules. 
+* An application always has at least a root module that enables bootstrapping and has many more feature modules.
 
 ## Task-01:
 Task-01 is to create a ToDo list where it saves the tasks given with the due date.
