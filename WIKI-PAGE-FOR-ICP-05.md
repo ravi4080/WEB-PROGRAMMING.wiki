@@ -42,9 +42,12 @@ This error message will be raised when the user skips to fill the task name.
 
  
 ## HTML Code Snippet
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(415).png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(416).png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(417).png)
+**Code Snippet for ToDo list division**<br>
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(415).png)<br><br><br>
+**Code Snippet for ToDo list division**<br>
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(416).png)<br><br><br>
+**Code Snippet for Countdown Timer division**<br>
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(417).png)<br><br><br>
 
 ## CSS Code Snippet
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(418).png)
