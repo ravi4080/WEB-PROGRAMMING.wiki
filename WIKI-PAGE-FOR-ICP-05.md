@@ -51,9 +51,9 @@ This error message will be raised when the user skips to fill the task name.
 ## Task-02:
 Task - 02 is to develop a basic countdown timer application using Angular elements. The Countdown Timer's objectiveis is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event. Here, I have clubbed both task-01 and task-02 to have use of the ToDo List. This made a countdown for the ToDo List. attached 
 ## Output
-![]()
-![]()
-![]()
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-ravi4080/blob/main/Documentation/Capture.PNG)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(414).png)
+
 
 
 
