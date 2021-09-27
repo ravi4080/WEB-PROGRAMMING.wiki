@@ -4,6 +4,9 @@
 [Source Code URL](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-ravi4080)<br>
 [WIKI URL](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-05)
 
+# Angular - Modules, Components
+Before going into the tasks, I would like to recall the basic concepts of Angular.
+
 
 ## Task-01:
 Task-01 is to create a ToDo list where it saves the tasks given with the due date.
