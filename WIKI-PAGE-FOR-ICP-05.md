@@ -9,6 +9,26 @@
 Task-01 is to create a ToDo list where it saves the tasks given with the due date.
  
 * I have used html, CSS, Angular to complete the given task. 
+* One can add any number of tasks with due date in the list.
+* After adding the task, there are delete and stopwatch options which enables the user to delete the task or to switch on the stopwatch.
+* If there are multiple tasks and you want to run stopwatch for the task you wish, you can just click the stopwatch symbol with the task. Then the timer starts running based on the due date of that particlar task.
+
+## Error Messages used:
+I have used various error messages to make the task more simpler.<br>
+**Code**<br>
+` this.errorMessage = "Due date can not be past date."` <br>
+**Explanation**<br>
+This error message will be raised when the user gives past due date instead of future date.
+
+**Code**<br>
+` this.errorMessage = "Please enter the due date."` <br>
+**Explanation**<br>
+This error message will be raised when the user skips to fill the due date.
+
+**Code**<br>
+`this.errorMessage = "Please enter the task name."` <br>
+**Explanation**<br>
+This error message will be raised when the user skips to fill the task name.
 
 
 ## Output
