@@ -1,8 +1,10 @@
 # **In Class Programming (ICP) – 05**
 # Angular
-[Video URL]() <br>
-[Source Code URL]()<br>
-[Public Repo URL ]()
+[Video URL](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=14e22488-ecd7-4f94-97dd-adb000766e92) <br>
+[Source Code URL](https://github.com/ravi4080/WEB-PROGRAMMING/tree/main/WEB-2021/WEB-ICP-05)<br>
+[Public Repo URL ](https://github.com/ravi4080/WEB-PROGRAMMING/tree/main/WEB-2021/WEB-ICP-05)
+[WIKI URL](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-05)
+
 
 ## Task-01:
 Task-01 is to create a ToDo list where it saves the tasks given with the due date.
