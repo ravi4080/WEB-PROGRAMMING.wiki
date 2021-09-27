@@ -7,17 +7,23 @@
 ## Task-01:
 Task-01 is to create a ToDo list where it saves the tasks given with the due date.
  
-* I have used Angular to complete the 
+* I have used html, CSS, Angular to complete the given task. 
 
 
 ## Output
-![Output1](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(404).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(406).png)
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(407).png)
+![Output1](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(414).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(419).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(420).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(421).png)
 
  
-## JavaScript Code Snippet
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP4-ravi4080/blob/main/ICP4/Documentation/Screenshot%20(408).png)
+## HTML Code Snippet
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(415).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(416).png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(417).png)
+
+## CSS Code Snippet
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-05/Documentation/Screenshot%20(418).png)
 
  
 
