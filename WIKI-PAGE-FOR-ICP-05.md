@@ -29,14 +29,12 @@ Task-01 is to create a ToDo list where it saves the tasks given with the due dat
  
 
 ## Task-02:
-Task - 02 is to build a stopwatch. Here, I have clubbed both task-01 and task-02 to have use of the ToDo List. This made a countdown for the ToDo List. attached 
+Task - 02 is to develop a basic countdown timer application using Angular elements. The Countdown Timer's objectiveis is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event. Here, I have clubbed both task-01 and task-02 to have use of the ToDo List. This made a countdown for the ToDo List. attached 
 ## Output
 ![]()
 ![]()
 ![]()
 
-## JavaScript Code Snippets
-![]()
 
 
  
