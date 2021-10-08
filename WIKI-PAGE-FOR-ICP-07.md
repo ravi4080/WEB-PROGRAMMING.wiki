@@ -1,4 +1,4 @@
-Github Link: [WIKI](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
+Github Link: (https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
 
 Video Link: 
 
