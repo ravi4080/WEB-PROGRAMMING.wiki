@@ -1,8 +1,8 @@
-Github Link: (https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
+Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
 
 Video Link: 
 
-Wiki Link: 
+Wiki Link: [WIKI FOR ICP-07](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-07)
 
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
@@ -59,5 +59,9 @@ This component enables the user to delete a book from the database. This deletio
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILSHTML.png)<br><br>
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILTS.png)
 
+### UI CHANGES
+![UI](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/UICHANGE.png)
+![CSS](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/CSSINCREATE.png)
+![OP](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/MAINOP.png)
 ***
 # THE END
