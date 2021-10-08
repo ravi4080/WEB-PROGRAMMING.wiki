@@ -1,15 +1,15 @@
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
 
-DataBase: Connecting to MongoDB
-First, install MongoDB on my local system and create a database where you want to store the data for your application. I have used the default local folder for storing the data.
+### DataBase: Connecting to MongoDB
+Install the latest version of MongoDB and set the path in the environment variables. Then connect to the MongoDB Compass. Using MongoDB Compass, we can access the data and also apply CRUD operations directly from there. 
 
-Using MongoDB Compass, we can access the data and also apply CRUD operations directly from there. Steps to Connect:
-
+Steps to Connect: <br>
 Install MongoDB using https://www.mongodb.com/try/download/community
 Follow the default steps to install
-Open the MongoDB folder > Server > 4.4 > bin
-Double click on mongod.exe to connect to the database -> Open the MongoDB Compass and enter the connection path that we use in our node(app.js). -> Click on connect and then we can see the DB and the collections.
+Open the MongoDB folder > Server > 5.0 > bin  **->**
+Double click on mongod.exe to connect to the database **->** Open the MongoDB Compass and enter the connection path that we use in our node(app.js).
+**->** Click on connect and then we can see the DB and the collections.
 
 
 
