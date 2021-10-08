@@ -26,41 +26,33 @@ _**MongoDB Compass with established connection**_
 Node.js is a free, open-sourced, cross-platform JavaScript run-time environment that lets developers write command-line tools and server-side scripts outside of a browser.<br>
 The node is used to connect to the database and accepts all the requests one-by-one from a client and based on the path, the response is sent to the client.
 
+The following screenshot shows the book.js code where I have added the code part for DELETE and UPDATE functions.<br>
+Book.js can be found in the module routes
 
-Angular Code
-Books
-Adding books is done using the details taken from the user and making an API call to add the book to the database.<br>
-![dbdata](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/DBDATA.png)
-_**MongoDB Compass with a database and saved data**_
+![APPJS](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/APPJSCODE.png)
 
 
+### Following are the code snippets for the main components in the Library Management System. These are: book, book-edit, and book-delete
 
+### book component
+In this component, we can add a book to the database and save it through the HTML for submission by the user. After user submission, there will be an API call and this data will be saved in the database.
+![BOOKHTML](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKHTML.png)<br><br><br>
 
+**Output**
+![BOOK](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKSAVED1.png)
 
+### book-edit component
+Once saving a book into the database, the user is able to edit the details of the book by clicking on the edit button. This functionality is attached with the book-edit component.
 
-Output
+![bookedithtml](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKEDITHTML.png)<br><br>
+![bookeditts](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKEDITTS.png)
+**Output**
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILS.png)
 
-
-Edit the Details of the Book
-The details of the book are fetched on ngOnInit() lifecycle method and shown to the user and the user can edit the details and hit on save to update the details of that book.
-
-
-
-
-
-
-
-Output of Edit screen for books
-
-
-
-
-Delete a book
-Deleting a book is done using the id that is fetched from the URL by matching the params. As id is unique the book is deleted using it.
-
-
-
-
+### book-details component
+This component enables the user to delete a book from the database. This deletion is done with the unique id matching in the datbse and user required record.<br><br>
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILSHTML.png)<br><br>
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILTS.png)
 
 
 
