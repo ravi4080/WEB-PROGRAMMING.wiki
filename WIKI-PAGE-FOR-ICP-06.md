@@ -4,45 +4,10 @@ Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.asp
 
 Wiki Link: [WIKI PAGE](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-06)
 
-***
 
+In this ICP6, we cover the introduction to routers, services, HTTP, and RESTful APIs in Angular. <br>
+We will be using 2 APIs called Foursquare and EDAMAM in our application.
 
-In this ICP6, 
- 
-We learn introduction to routers, services, HTTP, and RESTful APIs in Angular. We will be using 2 APIs called Foursquare and EDAMAM in our application.
-
-* Foursquare API: 
-
-  Sign-up an account to use API (https://foursquare.com/developers/apps)
-  
-  Use the client id and client secret for the API request that you make.
-  
-  The following screenshot displays the id and secret key of a user after creating the respective account.
-![FOURSQAURE](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-ravi4080/blob/main/DOCUMENTATION/Screenshot%20(433)_LI.jpg)
-
-
-
-
-* EDAMAM API: 
-
-  Sign-up an account to use API (https://developer.edamam.com/edamam-docs-recipe-api)
-
-  Use Recipe Search API
-  
-  Use the App id and Application Keys for the API request that you make.
-
-  The following screenshot displays the id and secret key of a user after creating the respective account.
-![EDAMAM](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-ravi4080/blob/main/DOCUMENTATION/Screenshot%20(431)_LI.jpg)
-
-
-
-* To run the application, navigate through the source folder in command prompt and run "ng-serve --open"
-
-* This command will redirect to the output page and you can go for manual testing.
-![CMD](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-06/DOCUMENTATION/Screenshot%20(435).png)
-
-
-***
 **Task 1**
 
 * Create an application in Angular using EDAMAM API to search and display recipes
@@ -56,6 +21,34 @@ We learn introduction to routers, services, HTTP, and RESTful APIs in Angular. W
 * UI displays restaurant name, location, and link to map
 
 ***
+### Foursquare API: 
+
+* Sign-up an account to use API (https://foursquare.com/developers/apps) 
+* Use the client id and client secret for the API request that you make.   
+* The following screenshot displays the id and secret key of a user after creating the respective account.
+![FOURSQAURE](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-ravi4080/blob/main/DOCUMENTATION/Screenshot%20(433)_LI.jpg)
+
+
+
+
+### EDAMAM API: 
+
+* Sign-up an account to use API (https://developer.edamam.com/edamam-docs-recipe-api)
+* Use Recipe Search API
+* Use the App id and Application Keys for the API request that you make.
+
+  The following screenshot displays the id and secret key of a user after creating the respective account.
+![EDAMAM](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-ravi4080/blob/main/DOCUMENTATION/Screenshot%20(431)_LI.jpg)
+
+
+
+* To run the application, navigate through the source folder in command prompt and run "ng-serve --open"
+
+* This command will redirect to the output page and you can go for manual testing.
+![CMD](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/WEB-2021/WEB-ICP-06/DOCUMENTATION/Screenshot%20(435).png)
+
+
+
 
 Code: <br>
 Changes made in UI
