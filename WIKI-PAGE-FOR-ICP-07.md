@@ -1,4 +1,3 @@
-# Welcome to ICP-07 
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
 
