@@ -1,8 +1,8 @@
-Github Link: [GIT PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-ravi4080.git)
+Github Link: [WIKI](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
 
-Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=645d2d1f-7362-49e8-bd03-adb7005f2acb)
+Video Link: 
 
-Wiki Link: [WIKI PAGE](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-06)
+Wiki Link: 
 
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
