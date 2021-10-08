@@ -31,6 +31,9 @@ Book.js can be found in the module routes
 
 ![APPJS](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/APPJSCODE.png)
 
+**Output before adding a book to the system**
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/MAINOP.png)
+
 
 ### Following are the code snippets for the main components in the Library Management System. These are: book, book-edit, and book-delete
 
@@ -39,6 +42,8 @@ In this component, we can add a book to the database and save it through the HTM
 ![BOOKHTML](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKHTML.png)<br><br><br>
 
 **Output**
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/ADDSCREEN.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/CREATEBOOK.png)
 ![BOOK](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKSAVED1.png)
 
 ### book-edit component
@@ -54,6 +59,5 @@ This component enables the user to delete a book from the database. This deletio
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILSHTML.png)<br><br>
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080/blob/main/Documentation/BOOKDETAILTS.png)
 
-
-
-Thank you!!!
+***
+# THE END
