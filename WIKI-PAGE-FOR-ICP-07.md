@@ -1,8 +1,22 @@
-Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
+## ICP 7
 
-Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b22c4d4d-ad40-498e-ac19-adbd01191658)
+*  ICP Group 32
+* Name : Ravi Krishna Teja Dachepalli
+* Email : rdbgm@umsystem.edu
 
-Wiki Link: [WIKI FOR ICP-07](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-07)
+## My partner 
+
+* Partner Name : Manoj Desetty
+* Partner Email: mdkmy@umsystem.edu
+* Partner Repository:https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty
+
+## My Report ,Source code and video links :
+
+* Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080)
+
+* Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b22c4d4d-ad40-498e-ac19-adbd01191658)
+
+* Wiki Link: [WIKI FOR ICP-07](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-07)
 
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
