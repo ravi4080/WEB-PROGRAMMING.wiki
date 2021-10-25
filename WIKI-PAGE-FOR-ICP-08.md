@@ -42,15 +42,15 @@ Install Android Studio [Android Studio](https://developer.android.com/studio/ind
 Following are the code snippets extracted after making the necessary changes.<br>
 **Code Snippets:** <br>
 
-Following snippet shows where to give permissions to enable internet in AndroidManifest.xml and also to link up the navigation page to the main page.
-
+1. Following snippet shows where to give permissions to enable internet in AndroidManifest.xml and also to link up the navigation page to the main page.
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.03.10%20AM.png)
 1. Following code snippet refers to the MainActivity.java where the we have written the logic. i.e, to navigate to the next page when Login button is clicked after entering the correct credentials.![main](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.02.25%20AM.png)
 
-1. Following code snippet refers to the newactivity.java where this contains the logic for the second page which will be navigated by user once after clicking login page. This contains logic to logout from the account.
+1. Following code snippet refers to the NewActivity.java where this contains the logic for the second page which will be navigated by user once after clicking login page. This contains logic to logout from the account.![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.02.10%20AM.png)
 
-Following code snippet displays the layout design of the main page. Here, we can edit all the properties of the html components like button, textbox, textfield, etc., As this task belongs to login activity, we will have an option to select the "Login Activity" page layout while creating new application. However, there will be only few default page layouts which are generally used in android applications.
+1. Following code snippet displays the layout design of the main page. Here, we can edit all the properties of the html components like button, textbox, textfield, etc., As this task belongs to login activity, we will have an option to select the "Login Activity" page layout while creating new application. However, there will be only few default page layouts which are generally used in android applications.![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.02.51%20AM.png)
 
-Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials. 
+1. Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials.![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.03.01%20AM.png) 
 
-**Output Screen of Mobile Application**
+**Output Screens of Mobile Application**
 
