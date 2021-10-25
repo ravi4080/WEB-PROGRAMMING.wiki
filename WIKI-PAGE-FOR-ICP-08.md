@@ -61,4 +61,7 @@ Following are the code snippets extracted after making the necessary changes.<br
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.04.42%20AM.png)
 1. Following image displays the error message if wrong credentials are entered
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/ERRORMSG.png)
+5. Following page displays the initial login page when LOGOUT button is clicked.
+![one](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.04.23%20AM.png)
+
 
