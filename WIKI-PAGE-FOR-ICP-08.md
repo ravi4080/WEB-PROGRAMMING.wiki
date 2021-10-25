@@ -52,5 +52,13 @@ Following are the code snippets extracted after making the necessary changes.<br
 
 1. Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials.![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.03.01%20AM.png) 
 
-**Output Screens of Mobile Application**
+### Output Screens of Mobile Application
+1. Following image displays the initial login page without credentials
+![one](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.04.23%20AM.png)
+1. Following image displays the login page when credentials entered
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.04.38%20AM.png)
+1. Following image displays the navigated page once after entering correct login credentials and clicking LOGIN button. This page displays **Login Successful** message.
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/Screen%20Shot%202021-10-23%20at%201.04.42%20AM.png)
+1. Following image displays the error message if wrong credentials are entered
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-08/ERRORMSG.png)
 
