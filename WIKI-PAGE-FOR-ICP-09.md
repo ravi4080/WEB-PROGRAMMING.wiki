@@ -34,27 +34,43 @@ Understand the starter code for ordering coffee and make a simple mobile applica
 
 Following are the code snippets extracted after making the necessary changes.<br>
 **Code Snippets:** <br>
+## We have followed the steps in the lesson plan and source code for completing the ICP.
 
-1. Following snippet shows were to give permissions to enable internet in AndroidManifest.xml and also to link up the navigation page to the main page.
-![]()
-1. Following code snippet refers to the MainActivity.java where the we have written the logic. i.e, to navigate to the next page when Login button is clicked after entering the correct credentials.![main]()
+Following Code Snippets will explain clearly.
+## Code Snippets:
 
-1. Following code snippet refers to the NewActivity.java where contains the logic for the second page which will be navigated by user once after clicking login page. This contains logic to logout from the account.![]()
+1. The following Code Snippet refers to activity_main.java, which contains the logic i.e., Reading User Name, Adding Toppings(Checkboxes), and when we clicked on a Summary button it navigates to the Summary page.
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java2.png)
+![java3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java3.png)
 
-1. Following code snippet displays the layout design of the main page. Here, we can edit all the properties of the html components like button, textbox, textfield, etc., As this task belongs to login activity, we will have an option to select the "Login Activity" page layout while creating new application. However, there will be only few default page layouts which are generally used in android applications.![]()
+1. Following Code, Snippets refers to the SummaryActivity.java, which contains the logic of the second page which will be navigated by the user when clicked on the summary button. It has logic for listing the order summary, placing an order, and sending an Email with an order summary.
+![summary](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summaryactivityjava.png)
 
-1. Following page is related to "new_activity" page where we have setup for navigation when user logins with correct credentials.![]() 
+1. Following code, the snippet displays the layout design of the main page(Order Page). As this task belongs to the order activity, we will have an option to select the "Empty Activity" page layout while creating a new application. Here, we can add and edit all the properties of the HTML components like buttons, textbox, text fields, checkboxes in the layout. However, there will be available only a few default page layouts that are generally used in android applications.
 
-### Output Screens of Mobile Application
-1. Following image displays the initial login page without credentials
-![one]()
-1. Following image displays the login page when credentials entered
-![]()
-1. Following image displays the navigated page once after entering correct login credentials and clicking LOGIN button. This page displays **Login Successful** message.
-![]()
-1. Following image displays the error message if wrong credentials are entered
-![]()
-5. Following page displays the initial login page when LOGOUT button is clicked.
-![one]()
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design2.png)
 
+1. The following page is related to the "activity_summary" page where we have set up for viewing the List of Order and buttons for Placing an Order(Which redirects it for sending an Email with Order Summary) and Go To Order(which navigates to it the main screen i.e., Order Page).
 
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summarydesign1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summarydesign2.png)
+
+## Output Screens of Mobile Application
+
+1. The following image displays the Main Screen(Order Page) of an Application(Get Pizza).
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic1.png)
+
+1. The following image displays how the user can add toppings(checkboxes).
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic2.png)
+
+1. The following image displays the Email which contains the order summary when clicked on the Place Order button.
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic3.png)
+
+1. The following images display the Order Page which is redirected when the user clicked on the Go To Order button.
+
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic3.png)
