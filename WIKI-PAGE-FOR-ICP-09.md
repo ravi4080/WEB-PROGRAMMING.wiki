@@ -17,7 +17,7 @@
 
 * Video Link: [VIDEO LINK]()
 
-* Wiki Link: [WIKI PAGE FOR ICP 08](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-09)
+* Wiki Link: [WIKI PAGE FOR ICP 09](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-09)
 
 ### Developing food ordering applications for Android
 ### Task-01
