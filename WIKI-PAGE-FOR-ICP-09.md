@@ -8,16 +8,16 @@
 
 * Partner Name : Manoj Desetty
 * Partner Email: mdkmy@umsystem.edu
-* Partner Repository:
+* Partner Repository: 
 
 
 ## My Report ,Source code and video links :
 
-* Github Link: [PRIVATE REPO]()
+* Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP9-ravi4080.git)
 
 * Video Link: [VIDEO LINK]()
 
-* Wiki Link: [WIKI PAGE FOR ICP 08]()
+* Wiki Link: [WIKI PAGE FOR ICP 08](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-09)
 
 ### Developing food ordering applications for Android
 ### Task-01
