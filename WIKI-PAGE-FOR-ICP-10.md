@@ -8,7 +8,7 @@
 
 * Partner Name : Manoj Desetty
 * Partner Email: mdkmy@umsystem.edu
-* Partner Repository: 
+* Partner Repository: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-Manojdesetty)
 
 
 ## My Report ,Source code and video links :
