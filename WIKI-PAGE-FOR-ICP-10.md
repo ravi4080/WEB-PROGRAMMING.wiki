@@ -27,8 +27,6 @@ RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
 * On clicking any item Earthquake, the user must be directed to the USGS web page, which contains further information about the selected earthquake. 
 * Follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xml to complete the functionality
 
-Following are the code snippets extracted after making the necessary changes.<br>
-**Code Snippets:** <br>
 We have followed the steps in the lesson plan and source code for completing the ICP. Following Code Snippets will explain clearly.
 ## Code Snippets:
 
