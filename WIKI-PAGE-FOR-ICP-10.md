@@ -19,18 +19,13 @@
 
 * Wiki Link: [WIKI PAGE FOR ICP 09](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-10)
 
-### Developing food ordering applications for Android
+### Programming Elements:
+RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
 ### Task-01
-Understand the starter code for ordering coffee and make a simple mobile application to order a pizza with the following requirements.
-* The main activity should look as below (make suitable changes for the pizza ordering app!).
-* Add two more options for the toppings. 
-* Create the 'ORDER' and 'SUMMARY' buttons beside each other
-* When clicked on the 'SUMMARY' button, the summary should display in a new activity in a List View
-* When clicked on the 'GO TO ORDER' button, the screen should navigate back to the order screen.
-* When clicked on the 'ORDER' button, the option to send an email with the summary of the order should be displayed as follows 
-
-**We have followed the steps given in the Lesson plan to complete this ICP.**<br>
-
+**Earthquake Info App:** 
+* Create a mobile application with the following requirements.1.The main activity should be a list of earthquakes with information as shown below
+* On clicking any item Earthquake, the user must be directed to the USGS web page, which contains further information about the selected earthquake. 
+* Follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xml to complete the functionality
 
 Following are the code snippets extracted after making the necessary changes.<br>
 **Code Snippets:** <br>
@@ -39,15 +34,25 @@ Following are the code snippets extracted after making the necessary changes.<br
 Following Code Snippets will explain clearly.
 ## Code Snippets:
 
-1. The following Code Snippet refers to activity_main.java, which contains the logic i.e., Reading User Name, Adding Toppings(Checkboxes), and when we clicked on a Summary button it navigates to the Summary page.
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java1.png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java2.png)
-![java3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/java3.png)
+Following Code, Snippets refers to the QueryUtils.java, which contains the logic for **TODO1, TODO2, TODO3**<br>
+**TODO1:** Following is the code snippet to create a URL from the requestUrl string and make a GET request to it.
+<br>`url = new URL(requestUrl);`<br>
+ `HttpURLConnection connection = (HttpURLConnection) url.openConnection();`<br>
+ `connection.setRequestMethod("GET");`<br>
+**TODO2:** Following is the code snippet to read from the URL connection and store it as a string.<br>
+ `connection.setRequestProperty("Accept", "application/json");`<br>
 
-1. Following Code, Snippets refers to the SummaryActivity.java, which contains the logic of the second page which will be navigated by the user when clicked on the summary button. It has logic for listing the order summary, placing an order, and sending an Email with an order summary.
-![summary](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summaryactivityjava.png)
+**TODO3:** Following is the code snippet to parse the jsonResponse string obtained from step 2 as per the requirement.
+![querytodo3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/querycode.png)
+![query](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava2.png)
 
-1. Following code, the snippet displays the layout design of the main page(Order Page). As this task belongs to the order activity, we will have an option to select the "Empty Activity" page layout while creating a new application. Here, we can add and edit all the properties of the HTML components like buttons, textbox, text fields, checkboxes in the layout. However, there will be available only a few default page layouts that are generally used in android applications.
+The following Code Snippet refers to EarthquakeActivity.java, which contains the logic i.e.,
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activityjava1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activitjava2.png)
+![java3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activityjava3.png)
+
+Following code, the snippet displays the layout design of the main page(Order Page). As this task belongs to the order activity, we will have an option to select the "Empty Activity" page layout while creating a new application. Here, we can add and edit all the properties of the HTML components like buttons, textbox, text fields, checkboxes in the layout. However, there will be available only a few default page layouts that are generally used in android applications.
 
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design1.png)
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design2.png)
