@@ -15,9 +15,9 @@
 
 * Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-ravi4080.git)
 
-* Video Link: [VIDEO LINK]()
+* Video Link: [VIDEO LINK](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8f7c0f55-00e7-43f8-8e5d-adda00154618)
 
-* Wiki Link: [WIKI PAGE FOR ICP 09](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-10)
+* Wiki Link: [WIKI PAGE FOR ICP 10](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-10)
 
 ### Programming Elements:
 RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
