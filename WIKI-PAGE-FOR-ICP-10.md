@@ -21,7 +21,7 @@
 
 ### Programming Elements:
 RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
-### Task-01
+### Task
 **Earthquake Info App:** 
 * Create a mobile application with the following requirements.1.The main activity should be a list of earthquakes with information as shown below
 * On clicking any item Earthquake, the user must be directed to the USGS web page, which contains further information about the selected earthquake. 
