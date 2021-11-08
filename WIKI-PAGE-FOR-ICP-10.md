@@ -15,7 +15,7 @@
 
 * Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-ravi4080.git)
 
-* Video Link: [VIDEO LINK](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3d00f157-5eb8-4ad8-b225-add3004d8fae)
+* Video Link: [VIDEO LINK]()
 
 * Wiki Link: [WIKI PAGE FOR ICP 09](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-10)
 
@@ -36,18 +36,45 @@ Following Code Snippets will explain clearly.
 
 Following Code, Snippets refers to the QueryUtils.java, which contains the logic for **TODO1, TODO2, TODO3**<br>
 **TODO1:** Following is the code snippet to create a URL from the requestUrl string and make a GET request to it.
-<br>`url = new URL(requestUrl);`<br>
- `HttpURLConnection connection = (HttpURLConnection) url.openConnection();`<br>
- `connection.setRequestMethod("GET");`<br>
+```
+`url = new URL(requestUrl);`
+`HttpURLConnection connection = (HttpURLConnection) url.openConnection();`
+`connection.setRequestMethod("GET");`
+```
 **TODO2:** Following is the code snippet to read from the URL connection and store it as a string.<br>
  `connection.setRequestProperty("Accept", "application/json");`<br>
 
 **TODO3:** Following is the code snippet to parse the jsonResponse string obtained from step 2 as per the requirement.
-![querytodo3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/querycode.png)
+```
+`try (InputStream stream = connection.getInputStream();`
+                 `InputStreamReader reader = new InputStreamReader(stream);`
+                 `BufferedReader buffer = new BufferedReader(reader)) {`
+                `StringBuilder builder = new StringBuilder();`
+
+                `String line;`
+                `while ((line = buffer.readLine()) != null){`
+                    `builder.append(line).append(System.lineSeparator());`
+                `}`
+
+                `JSONArray array = new JSONObject(builder.toString()).getJSONArray("features");`
+                `for (int i = 0; i != array.length(); i++) {`
+                    `JSONObject object = array.getJSONObject(i).getJSONObject("properties");`
+                    `earthquakes.add(new Earthquake(object.getDouble("mag"),`
+                            `object.getString("place"),`
+                            `object.getLong("time"),`
+                            `object.getString("url")));`
+                `}`
+            `}`
+```
 ![query](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava1.png)
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava2.png)
 
-The following Code Snippet refers to EarthquakeActivity.java, which contains the logic i.e.,
+The following Code Snippet refers to EarthquakeActivity.java, which contains the logic i.e., to create a new intent that views the earthquake URI. Here, we send the intent to launch a new activity.
+```
+`Intent intent = new Intent(Intent.ACTION_VIEW);`
+                `intent.setData(earthquakeUri);`
+                `startActivity(intent);`
+```
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activityjava1.png)
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activitjava2.png)
 ![java3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activityjava3.png)
