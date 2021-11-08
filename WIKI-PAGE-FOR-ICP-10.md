@@ -29,9 +29,7 @@ RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
 
 Following are the code snippets extracted after making the necessary changes.<br>
 **Code Snippets:** <br>
-## We have followed the steps in the lesson plan and source code for completing the ICP.
-
-Following Code Snippets will explain clearly.
+We have followed the steps in the lesson plan and source code for completing the ICP. Following Code Snippets will explain clearly.
 ## Code Snippets:
 
 Following Code, Snippets refers to the QueryUtils.java, which contains the logic for **TODO1, TODO2, TODO3**<br>
