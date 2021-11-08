@@ -69,7 +69,7 @@ Following Code, Snippets refers to the QueryUtils.java, which contains the logic
 ![query](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava1.png)
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/queryjava2.png)
 
-The following Code Snippet refers to EarthquakeActivity.java, which contains the logic i.e., to create a new intent that views the earthquake URI. Here, we send the intent to launch a new activity.
+The following Code Snippet refers to **TODO4** EarthquakeActivity.java, which contains the logic i.e., to create a new intent that views the earthquake URI. Here, we send the intent to launch a new activity.
 ```
 `Intent intent = new Intent(Intent.ACTION_VIEW);`
                 `intent.setData(earthquakeUri);`
@@ -79,30 +79,20 @@ The following Code Snippet refers to EarthquakeActivity.java, which contains the
 ![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activitjava2.png)
 ![java3](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/activityjava3.png)
 
-Following code, the snippet displays the layout design of the main page(Order Page). As this task belongs to the order activity, we will have an option to select the "Empty Activity" page layout while creating a new application. Here, we can add and edit all the properties of the HTML components like buttons, textbox, text fields, checkboxes in the layout. However, there will be available only a few default page layouts that are generally used in android applications.
-
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design1.png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/design2.png)
-
-1. The following page is related to the "activity_summary" page where we have set up for viewing the List of Order and buttons for Placing an Order(Which redirects it for sending an Email with Order Summary) and Go To Order(which navigates to it the main screen i.e., Order Page).
-
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summarydesign1.png)
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/summarydesign2.png)
+The following image displays the **TODO5** in AndroidManifest.xml where we add internet permissions.
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/manifesttodo.png)
 
 ## Output Screens of Mobile Application
 
-1. The following image displays the Main Screen(Order Page) of an Application(Get Pizza).
+1. The following image displays the Main Screen of the application which gives a list of earthquakes.
 
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic1.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/OP1.png)
 
-1. The following image displays how the user can add toppings(checkboxes).
+1. The following image displays the screen when clicked on the Earthquake and is directed to the USGS web page, which contains further information about the selected earthquake. 
 
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic2.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/OP2.png)
 
-1. The following image displays the Email which contains the order summary when clicked on the Place Order button.
+1. The following image displays further information on the selected Earthquake.
 
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic3.png)
+![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-10/Documentation/OP3.png)
 
-1. The following images display the Order Page which is redirected when the user clicked on the Go To Order button.
-
-![](https://github.com/ravi4080/WEB-PROGRAMMING/blob/main/MOBILE-2021/ICP-09/Documentation/outputpic3.png)
